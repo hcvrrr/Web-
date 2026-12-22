@@ -1,0 +1,81 @@
+{
+ "nombre": "PRYMA3D",
+ "whatsapp": "56984068089",
+ "correo": "cristobal.rios2015@gmail.com",
+ "envios": "Envíos a todo Chile.",
+ "titulo1": "Tu idea,",
+ "titulo2": "grabada",
+ "titulo3": "e",
+ "titulo4": "impresa en 3D",
+ "subtitulo": "Lamicoides, señalética de seguridad y piezas 3D a tu medida. Envíos a todo Chile.",
+ "boton": "Cotizar por WhatsApp",
+ "cinta": "Lamicoides\nPlacas para tableros\nSeñalética de seguridad\nGalvanos y trofeos\nImpresión 3D\nEnvíos a todo Chile",
+ "h_servicios": "Qué hacemos",
+ "h_sobre": "Quién está detrás",
+ "sobre": "Soy Herno Vargas, creador de PRYMA3D. Me dedico al grabado láser de lamicoides y al diseño e impresión 3D.\n\nCada encargo se trabaja según lo que necesitas, desde los rótulos de un tablero eléctrico hasta un trofeo para tu evento. Me envías la idea, las medidas o una foto, acordamos el diseño y lo recibes donde estés en Chile.",
+ "h_clientes": "Fotos de clientes",
+ "t_clientes": "Algunos trabajos hechos a pedido. Toca una foto para verla grande.",
+ "h_pedido": "Mi pedido",
+ "h_contacto": "Contacto",
+ "color_acento": "#f2c100",
+ "color_oscuro": "#262b31",
+ "color_fondo": "#eef0f2",
+ "portada": [
+  "img/portada1.jpg",
+  "img/portada2.jpg",
+  "img/portada3.jpg"
+ ],
+ "foto_sobre": "img/sobre.jpg",
+ "servicios": [
+  {
+   "titulo": "Lamicoides y placas para tableros",
+   "texto": "Rótulos para botoneras, identificación de equipos, paradas de emergencia y placas de datos, grabados a láser con letra nítida.",
+   "precio": "",
+   "pago": "",
+   "foto": "img/servicio1.jpg"
+  },
+  {
+   "titulo": "Señalética de seguridad",
+   "texto": "Letreros de peligro y advertencia para tableros, salas eléctricas y equipos energizados.",
+   "precio": "",
+   "pago": "",
+   "foto": "img/servicio2.jpg"
+  },
+  {
+   "titulo": "Galvanos y trofeos",
+   "texto": "Premios diseñados a tu medida, con impresión 3D, placa grabada o iluminación.",
+   "precio": "",
+   "pago": "",
+   "foto": "img/servicio3.jpg"
+  },
+  {
+   "titulo": "Diseño e impresión 3D",
+   "texto": "Máscaras, piezas, prototipos y objetos decorativos. Trae tu idea y la modelamos.",
+   "precio": "",
+   "pago": "",
+   "foto": "img/servicio4.jpg"
+  }
+ ],
+ "galeria": [
+  {
+   "titulo": "Centro de control de bombas de riego, con placas y señalética",
+   "foto": "img/cliente1.jpg"
+  },
+  {
+   "titulo": "Rotulado interior y cuadro de circuitos del mismo tablero",
+   "foto": "img/cliente2.jpg"
+  },
+  {
+   "titulo": "Galvano Pasaje a Arcadia 2026",
+   "foto": "img/cliente3.jpg"
+  },
+  {
+   "titulo": "Trofeo Olimpiadas Tecnológicas 2025",
+   "foto": "img/cliente4.jpg"
+  },
+  {
+   "titulo": "Rótulos de entrada y salida para tableros",
+   "foto": "img/cliente5.jpg"
+  }
+ ]
+}
